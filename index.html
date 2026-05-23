@@ -1,0 +1,318 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memoria de Jade – Cuidados</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--bg:#fdfcfa;
+--card:#ffffff;
+--text:#1e1e1e;
+--muted:#6b6b6b;
+--border:#e7e2dc;
+--accent:#1e1e1e;
+--light:#f4ede8;
+}
+
+*{
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+margin:0;
+padding:32px 20px 60px;
+background:var(--bg);
+color:var(--text);
+font-family:"Montserrat",system-ui,sans-serif;
+line-height:1.7;
+}
+
+.container{
+max-width:760px;
+margin:auto;
+}
+
+.logo{
+text-align:center;
+margin-bottom:2.5rem;
+}
+
+.logo .nombre{
+font-family:"Cinzel",serif;
+font-size:2rem;
+line-height:1.1;
+letter-spacing:0.04em;
+white-space:nowrap;
+}
+
+.logo .nombre .de{
+font-size:0.65em;
+vertical-align:middle;
+position:relative;
+top:-0.05em;
+}
+
+.logo .subtitulo{
+font-size:0.82rem;
+letter-spacing:3px;
+margin-top:8px;
+font-weight:300;
+}
+
+.hero{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:18px;
+padding:28px;
+margin-bottom:24px;
+box-shadow:0 4px 18px rgba(0,0,0,0.04);
+}
+
+.hero h1{
+font-family:"Cinzel",serif;
+font-size:2rem;
+margin:0 0 1rem;
+font-weight:600;
+text-align:center;
+}
+
+.hero p{
+margin:0;
+text-align:center;
+color:var(--muted);
+}
+
+.section{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:18px;
+padding:26px;
+margin-bottom:20px;
+box-shadow:0 4px 18px rgba(0,0,0,0.04);
+}
+
+.section h2{
+font-family:"Cinzel",serif;
+font-size:1.4rem;
+margin-top:0;
+margin-bottom:1rem;
+}
+
+.section h3{
+margin-top:1.8rem;
+margin-bottom:0.8rem;
+font-size:1rem;
+font-weight:600;
+}
+
+.section p{
+margin:0 0 1rem;
+}
+
+.section ul{
+padding-left:1.2rem;
+margin:0;
+}
+
+.section li{
+margin-bottom:0.7rem;
+}
+
+.warning{
+background:#f7f3ef;
+border-left:4px solid var(--accent);
+padding:16px;
+border-radius:10px;
+margin-top:1rem;
+}
+
+.footer{
+text-align:center;
+margin-top:40px;
+color:var(--muted);
+font-size:0.9rem;
+}
+
+@media (max-width:640px){
+
+body{
+padding:24px 14px 40px;
+}
+
+.logo .nombre{
+font-size:1.7rem;
+}
+
+.hero h1{
+font-size:1.6rem;
+}
+
+.section{
+padding:22px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">
+<div class="nombre">MEMORIA <span class="de">DE</span> JADE</div>
+<div class="subtitulo">BODY PIERCING</div>
+</div>
+
+<div class="hero">
+<h1>Guía de Cuidados</h1>
+<p>
+Tu piercing necesita tiempo, paciencia y cuidados adecuados para cicatrizar correctamente. Sigue estas recomendaciones durante todo el proceso de cicatrización.
+</p>
+</div>
+
+<div class="section">
+<h2>Soluciones de limpieza</h2>
+
+<p>
+La solución salina estéril envasada es una opción suave y recomendada para el cuidado de piercings.
+</p>
+
+<ul>
+<li>Utiliza solución salina estéril para lavado de heridas.</li>
+<li>Los ingredientes deben incluir únicamente cloruro de sodio al 0.9%.</li>
+<li>No prepares mezclas caseras de sal marina.</li>
+<li>No utilices soluciones para lentes de contacto, gotas para ojos ni sprays nasales.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Cuidados generales</h2>
+
+<ul>
+<li>Lava tus manos antes de tocar el piercing.</li>
+<li>No gires ni muevas la joyería durante la cicatrización.</li>
+<li>Limpia el área con solución salina estéril.</li>
+<li>Seca con gasa o papel desechable limpio.</li>
+<li>Mantén tu ropa de cama limpia.</li>
+<li>Las duchas son más seguras que las bañeras.</li>
+</ul>
+
+<h3>Qué es normal</h3>
+
+<ul>
+<li>Sangrado leve</li>
+<li>Inflamación localizada</li>
+<li>Moretones</li>
+<li>Picazón</li>
+<li>Secreción clara o amarillenta que forma costras</li>
+</ul>
+
+<div class="warning">
+Un piercing puede parecer cicatrizado antes de estar completamente sano. Aunque por fuera se vea bien, el interior puede seguir siendo frágil.
+</div>
+</div>
+
+<div class="section">
+<h2>Qué evitar</h2>
+
+<ul>
+<li>Alcohol</li>
+<li>Peróxido de hidrógeno</li>
+<li>Jabones agresivos</li>
+<li>Ungüentos</li>
+<li>Jugar con la joyería</li>
+<li>Limpiar en exceso</li>
+<li>Fricción o presión constante</li>
+<li>Piscinas, jacuzzis y aguas potencialmente contaminadas</li>
+<li>Cosméticos o cremas sobre el piercing</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Piercings orales</h2>
+
+<ul>
+<li>Usa enjuague bucal sin alcohol.</li>
+<li>Cepilla dientes y lengua regularmente.</li>
+<li>Enjuaga con agua después de comer, beber o fumar.</li>
+<li>Evita alimentos muy calientes, picantes o ácidos durante las primeras semanas.</li>
+<li>Evita jugar con la joyería.</li>
+<li>Evita besos húmedos y sexo oral durante la cicatrización.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Stretching</h2>
+
+<ul>
+<li>El piercing debe estar completamente cicatrizado antes de comenzar.</li>
+<li>Nunca fuerces la joyería.</li>
+<li>Evita aumentar varias tallas rápidamente.</li>
+<li>Si existe dolor intenso o sangrado, detente.</li>
+<li>El proceso requiere paciencia y tiempo.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Joyería inicial</h2>
+
+<p>
+La joyería utilizada en un piercing fresco debe priorizar seguridad y compatibilidad antes que apariencia.
+</p>
+
+<h3>Materiales recomendados</h3>
+
+<ul>
+<li>Titanio implant grade</li>
+<li>Acero implant grade</li>
+<li>Niobio</li>
+<li>Oro de 14k o superior libre de níquel y cadmio</li>
+<li>Platino</li>
+<li>Vidrio apto para autoclave</li>
+</ul>
+
+<h3>Calidad</h3>
+
+<ul>
+<li>La joyería debe tener acabado liso y pulido.</li>
+<li>Debe estar libre de rayones o irregularidades.</li>
+<li>La rosca interna o sistema threadless son preferibles.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Cuándo buscar atención médica</h2>
+
+<ul>
+<li>Dolor severo</li>
+<li>Inflamación intensa</li>
+<li>Secreción verde, gris o amarilla con mal olor</li>
+<li>Fiebre</li>
+<li>Líneas rojas alrededor del piercing</li>
+<li>Síntomas que empeoran con el tiempo</li>
+</ul>
+</div>
+
+<div class="footer">
+<p>
+Memoria de Jade — Body Piercing
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
+```
